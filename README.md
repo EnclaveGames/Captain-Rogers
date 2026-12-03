@@ -1,7 +1,13 @@
 Captain Rogers
 =======
 
-Captain Rogers: Asteroid Belt of Sirius - an HTML5 mobile game made with ImpactJS.
+Captain Rogers: Asteroid Belt of Sirius is an HTML5 mobile game, ported from ImpactJS to Phaser 4.
+
+## Running locally
+
+Run `npm install`, `npm run build`, then `npm start` and open http://localhost:8000. The checked-in Phaser bundle also allows the game to be served as static files without a build. A service worker caches the game for offline use after the first successful load on HTTPS or localhost.
+
+Tap or hold the up arrow to fly up; release to fall. Use B to activate a bomb, P to pause or resume, and Enter to restart. The game retains the original `rogers-highscore` and `rogers-audio` local storage keys. Localized artwork follows the browser language, with English as the fallback.
 
 ## Licensing
 

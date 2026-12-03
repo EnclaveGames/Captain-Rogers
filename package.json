@@ -1,0 +1,13 @@
+{
+  "name": "captain-rogers",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Captain Rogers: Asteroid Belt of Sirius",
+  "scripts": {
+    "build": "mkdir -p vendor && cp node_modules/phaser/dist/phaser.min.js vendor/phaser.min.js && tr -d '\\r' < node_modules/phaser/LICENSE.md > vendor/PHASER-LICENSE.md",
+    "start": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "phaser": "4.2.1"
+  }
+}
